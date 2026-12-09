@@ -1,5 +1,7 @@
 # PolyTrade Crypto Scalper
 
+**Read this first:** The backtest figures and strategy descriptions below are historical claims. They are not independently verified current performance, live trading results, or evidence of deployment readiness.
+
 Algorithmic trading bot powered by a **Pure Quant Engine (v3.6)** specializing in **Polymarket 5-minute binary prediction markets**. 
 Designed for sub-second execution, zero-latency signal processing, and smart tiered capital protection.
 
